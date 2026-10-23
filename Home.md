@@ -1,4 +1,4 @@
-## **Welcome to the AnimalLogger_RoboticsInnovation wiki!**
+## **Welcome to the wiki!**
 
 This is the wiki page for LGS Talos' Innovation project, we hope to use this wiki to help explain our project in a simple easy way to understand.
 
