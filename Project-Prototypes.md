@@ -1,4 +1,4 @@
-# Initial Project Prototype
+# Initial Project Prototype V1
 
 So the idea initially came to us on Friday the 23rd of October 2026, so I immediately got to work trying to make an initial prototype to work as a proof of concept for the idea.
 
