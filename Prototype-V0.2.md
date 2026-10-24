@@ -27,3 +27,7 @@ Once you have successfully navigated to your folder in the terminal you can past
 export GEMINI_API_KEY="YOUR_API_KEY"
 ```
 
+That's it for this step meaning we have hit our 2nd milestone 
+
+
+
