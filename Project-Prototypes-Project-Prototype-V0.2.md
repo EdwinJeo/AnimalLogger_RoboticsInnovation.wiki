@@ -1,4 +1,4 @@
-# Project Prototype V0.2
+# Initial Project Prototype V0.2
 
 So after getting the initial success of getting the image widget to correctly load and display an image, we decided as a team that our next course of action would be to integrate the AI into the project. Seeing as this was the first time I would attempt to integrate an AI into one of my projects I decided that I would break it down into 5 steps. The steps I broke the process down into were as follows:
 
