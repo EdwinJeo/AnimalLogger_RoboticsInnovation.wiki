@@ -12,14 +12,18 @@ So after getting the initial success of getting the image widget to correctly lo
 
 My first step was first acquiring an API Key I could use. After doing some quick research on how to obtain an API Key I decided to first head to the [Google AI Studio](https://aistudio.google.com/welcome) website, I then proceeded to sign in and just take a look around the UI.
 
-After this I realised that I had to go to the Get Started button (detailed in the pictures below)
-<img width="1565" height="800" alt="image depicting an arrow located next to a get started buttons" src="https://github.com/user-attachments/assets/0a7657bd-b87d-41bf-9144-254c0f72f5d7" />
+I then got started with getting an API Key, it was a relatively simple process that was pretty self explanatory and guided by a setup wizard I was done in no time .
 
-After clicking that button the next step is to go to the dashboard where you can finally create an API Key 
-<img width="1565" height="650" alt="image" src="https://github.com/user-attachments/assets/2ec70e44-0851-4f94-b26b-de184e810074" />
+### Step 2:
 
-After doing this the last step is to go to the top right and click create API Key and then a setup wizard will guide you through the process.
-<img width="1313" height="166" alt="image" src="https://github.com/user-attachments/assets/2da05b08-85c4-4293-99fb-f1c46c3ad30f" />
+The next milestone I wanted to hit was to embed the API Key into my terminal window that I would use for the local host control of this project. I knew that it would be a bad idea to hard code it into the python code as this would mean anyone could use it and incur charges so instead what I done was to embed it using an environment variable which would mean it was only visible on the backend and therefore only visible to me. There were a couple of steps involved in this process. The first of which was to open a terminal window and navigate to the folder in which my project is kept.
 
-After doing all of that I finally completed the first of my five milestones
+```bash 
+cd /Users/yourname/Desktop/Robotics/Innovation\ Idea\  
+```
+Once you have successfully navigated to your folder in the terminal you can paste in the command 
+
+```bash 
+export GEMINI_API_KEY="YOUR_API_KEY"
+```
 
