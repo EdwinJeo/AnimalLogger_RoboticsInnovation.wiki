@@ -15,7 +15,7 @@ After some consideration and deliberation with my teammates we decided to start 
 
 After getting all of this finalised with the team I started to get to work on the code, but before doing this I had to read up on some of the documentation for all of these libraries as well as getting an API key. After reading through all of the documentations I started on some of the code, initially first trying to get the image widget to work. My initial code for just getting the image widget to work and save an image somewhere was as follows:
 
-```
+```python
 #Importing the correct libraries
 import streamlit as st
 from google import genai 
